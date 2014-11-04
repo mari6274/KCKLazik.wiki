@@ -1,9 +1,9 @@
 Krótki opis biblioteki:
 Darmowa biblioteka, która dostarcza niskopoziomowy oraz wysokopoziomowy dostęp do karty graficznej, urządzeń wejściowych, dźwięku itp. Idealna do tworzenia gier 2D. Jest na licencji zlib/png, której treść jest poprzedzona następującymi stwierdzeniami: 
-   Biblioteka SFML jest całkowicie darmowa do jakiegokolwiek zastosowania, komercyjnego czy też nie,
-   opensourceowego czy też nie. Oznacza to, że możesz używać bibliotekę SFML w swoich projektach bez żadnych
-   ograniczeń. Informowanie o użyciu biblioteki SFML w swoich projektach nie jest wymaganie, jednak będzie mile
-   widziane.
+   > Biblioteka SFML jest całkowicie darmowa do jakiegokolwiek zastosowania, komercyjnego czy też nie,
+>    opensourceowego czy też nie. Oznacza to, że możesz używać bibliotekę SFML w swoich projektach bez żadnych
+>    ograniczeń. Informowanie o użyciu biblioteki SFML w swoich projektach nie jest wymaganie, jednak będzie mile
+>    widziane.
 
 Biblioteka SFML jest rozpowszechniana na zasadach licencji zlib/png.
 
