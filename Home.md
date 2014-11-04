@@ -1,20 +1,20 @@
-Łazik Marsjański
+# Łazik Marsjański
 
-Skład grupy
+**Skład grupy:**
 
 - Mariusz Mączkowski
 - Sławomir Golijasz
 - Paweł Pisarek
 
-Krótki opis projektu: Łazik marsjański bada Marsa, przemieszcza się po powierzchni Marsa. Wykonuje analizy obiektów, gromadzi dane oraz fotografuje teren. Z łazikiem komunikujemy się za pomocą komend wydawanych za pomocą klawiatury skonstruowanych w zdania. Polecenia można łączyć. Łazik może przekazać informacje o tym, że nie może wykonać jakiejś czynności. Może także podać powód. Dopytuje co zrobić w zaistniałej sytuacji.
+**Krótki opis projektu:** Łazik marsjański bada Marsa, przemieszcza się po powierzchni Marsa. Wykonuje analizy obiektów, gromadzi dane oraz fotografuje teren. Z łazikiem komunikujemy się za pomocą komend wydawanych za pomocą klawiatury skonstruowanych w zdania. Polecenia można łączyć. Łazik może przekazać informacje o tym, że nie może wykonać jakiejś czynności. Może także podać powód. Dopytuje co zrobić w zaistniałej sytuacji.
 
-Wykorzystywane technologie:
+**Wykorzystywane technologie:**
 
 1. C++
 2. [SFML 2.1](https://github.com/mari6274/KCKLazik/wiki/SFML-2.1) - Biblioteka multimedialna (głównie do prezentacji grafiki) [http://www.sfml-dev.org](http://www.sfml-dev.org)
 3. AIML (???)
 
-Polecenia:
+**Polecenia:**
 
     znajdź trasę do <koordynaty> i idź
     idź po prostej do <koordynaty>/<miejsca>
@@ -28,13 +28,13 @@ Polecenia:
     prezentuj zgromadzone dane
     zbliż się do <obiekt>
 
-Przykładowe polecenie łączone:
+**Przykładowe polecenie łączone:**
 
     idź do <koordynaty>/<miejsca> i opisz otoczenie (wypisanie okolicznych obiektów)
     wykonaj analize <nazwa pobranego obiektu> i przeslij <dane obiektu>
     przesuń się <o ile> i obróć się w<kierunek>, a następnie idź do <koordynaty>/<miejsca> oraz sfotografuj okoliczne obiekty
 
-Przykład dialogu z agentem
+**Przykład dialogu z agentem:**
 
     >>> Przesuń się o 100 w lewo
     Po drodze napotkano przeszkodę: skała. Wykonać analizę?
