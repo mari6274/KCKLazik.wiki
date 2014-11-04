@@ -11,7 +11,7 @@ Krótki opis projektu: Łazik marsjański bada Marsa, przemieszcza się po powie
 Wykorzystywane technologie:
 
 1. C++
-2. SFML 2.1 - Biblioteka multimedialna (głównie do prezentacji grafiki) [http://www.sfml-dev.org](http://www.sfml-dev.org)
+2. [SFML 2.1](https://github.com/mari6274/KCKLazik/wiki/SFML-2.1) - Biblioteka multimedialna (głównie do prezentacji grafiki) [http://www.sfml-dev.org](http://www.sfml-dev.org)
 3. AIML (???)
 
 Polecenia:
