@@ -3,3 +3,6 @@ KCKLazik jest symulatorem łazika marsjańskiego, który bada powierzchnie Marsa
 
 **Dostępne rozkazy:**
  - Brak
+
+**Opis interpretera:**
+wkrótce
