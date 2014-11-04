@@ -8,6 +8,6 @@ Darmowa biblioteka, która dostarcza niskopoziomowy oraz wysokopoziomowy dostęp
 Biblioteka SFML jest rozpowszechniana na zasadach licencji zlib/png.
 
 Linki:
--[http://www.sfml-dev.org/download/sfml/2.1/](http://www.sfml-dev.org/download/sfml/2.1/)/download
--[http://www.sfml-dev.org/tutorials/2.1/start-vc.php](http://www.sfml-dev.org/tutorials/2.1/start-vc.php)/tutorial
--[http://sfml-dev.org/index.php](http://sfml-dev.org/index.php)/strona domowa
+- [http://www.sfml-dev.org/download/sfml/2.1/](http://www.sfml-dev.org/download/sfml/2.1/)/download
+- [http://www.sfml-dev.org/tutorials/2.1/start-vc.php](http://www.sfml-dev.org/tutorials/2.1/start-vc.php)/tutorial
+- [http://sfml-dev.org/index.php](http://sfml-dev.org/index.php)/strona domowa
