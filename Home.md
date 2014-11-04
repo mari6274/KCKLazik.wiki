@@ -14,25 +14,25 @@
 2. [SFML 2.1](https://github.com/mari6274/KCKLazik/wiki/SFML-2.1) - Biblioteka multimedialna (głównie do prezentacji grafiki) [http://www.sfml-dev.org](http://www.sfml-dev.org)
 3. AIML (???)
 
-**Polecenia:**
+**Przykładowe polecenia:**
 
-    znajdź trasę do <koordynaty> i idź
-    idź po prostej do <koordynaty>/<miejsca>
-    przesuń się <o ile>
-    opisz otoczenie (wypisanie okolicznych obiektów)
-    wykonaj analize <nazwa pobranego obiektu>
-    sfotografuj
-    obróć się w<kierunek>
-    przeslij <dane obiektu>
-    podaj swoje koordynaty
-    prezentuj zgromadzone dane
-    zbliż się do <obiekt>
+- znajdź trasę do <koordynaty> i idź
+- idź po prostej do <koordynaty>/<miejsca>
+- przesuń się <o ile>
+- opisz otoczenie (wypisanie okolicznych obiektów)
+- wykonaj analize <nazwa pobranego obiektu>
+- sfotografuj
+- obróć się w<kierunek>
+- przeslij <dane obiektu>
+- podaj swoje koordynaty
+- prezentuj zgromadzone dane
+- zbliż się do <obiekt>
 
 **Przykładowe polecenie łączone:**
 
-    idź do <koordynaty>/<miejsca> i opisz otoczenie (wypisanie okolicznych obiektów)
-    wykonaj analize <nazwa pobranego obiektu> i przeslij <dane obiektu>
-    przesuń się <o ile> i obróć się w<kierunek>, a następnie idź do <koordynaty>/<miejsca> oraz sfotografuj okoliczne obiekty
+- idź do <koordynaty>/<miejsca> i opisz otoczenie (wypisanie okolicznych obiektów)
+- wykonaj analize <nazwa pobranego obiektu> i przeslij <dane obiektu>
+- przesuń się <o ile> i obróć się w<kierunek>, a następnie idź do <koordynaty>/<miejsca> oraz sfotografuj okoliczne obiekty
 
 **Przykład dialogu z agentem:**
 
