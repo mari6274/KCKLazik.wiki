@@ -4,4 +4,4 @@
 
 **Działanie interpretera:** wkrótce
 
-**Narzędzia wykorzystane do jego stworzenia:**
+**Narzędzia wykorzystane do jego stworzenia: AIML, Morfeusz**
