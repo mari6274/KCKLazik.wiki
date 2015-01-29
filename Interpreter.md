@@ -4,7 +4,7 @@
 
 **Działanie interpretera:** Po wpisaniu polecenia, program miał szukać słowa kluczowego, którym był czasownik polecenia, znalezienie odpowiedniej metody o ile polecenie było poprawne i istniało, natępnie znalezienie danych do metody i wykonanie jej.
 
-**Co udało się stworzyć:" Wyszukanie słowa kluczowego. Projekt stanął w kropce, gdy Sławek zastanawiał się jak napisać dalej interpreter.
+**Co udało się stworzyć:** Wyszukanie słowa kluczowego. Projekt stanął w kropce, gdy Sławek zastanawiał się jak napisać dalej interpreter.
 
 **Narzędzia wykorzystane do jego stworzenia:** Morfeusz i kod w C++
 
