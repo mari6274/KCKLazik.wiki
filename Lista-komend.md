@@ -6,10 +6,10 @@
 * zbliż się do _"nazwa obiektu"_
 
 **Komendy operacyjne:**
-1. sfotografuj
-2. analizuj próbkę _"podaj dwa argumenty"_
-3. analizuj probke _"podaj dwa argumenty"_
+* sfotografuj
+* analizuj próbkę _"podaj dwa argumenty"_
+* analizuj probke _"podaj dwa argumenty"_
 
 **Komendy komunikacyjne:**
-1. podaj swoje koordynaty
-2. prezentuj zgromadzone dane
+* podaj swoje koordynaty
+* prezentuj zgromadzone dane
