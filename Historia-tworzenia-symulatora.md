@@ -1,5 +1,5 @@
 # Historia tworzenia symulatora
-**Początki programu**
+**Początki programu**> 
 Na początku nasza grupa chciała zrobić grę o poczukiwaczu przygód. Jednak 2-3 tygodniach zmieniliśmy pomysł na łazik marsjański. Powodów było kilka. Pierwszym z nich było wymyślenie dość sensownej rozgrywki, drugim jak sensownie to połączyć z założeniami projektu. Sławek zauważył, że łazik marsjański robi to samo co miał robić poszukiwacz, więc projekt zmienił się na symulator łazik. W międzyczasie Mariusz zrobił podstawy programu.
 
 **Interpreter**
