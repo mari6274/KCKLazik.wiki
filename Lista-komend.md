@@ -2,7 +2,7 @@
 
 **Zdania złożone**
 
-Można wydawać więcej niż jedną komendę służą do tago zdania złożone. Przykładowa formuła _"komenda1 i komenda2"_.
+Można wydawać więcej niż jedną komendę służą do tago zdania złożone. Przykładowa formuła: _"komenda1 i komenda2"_.
 
 **Komendy służące do przemieszczania:**
 * idż po prostej do _"nazwa obiektu"_
