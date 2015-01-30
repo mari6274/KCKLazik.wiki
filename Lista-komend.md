@@ -18,3 +18,4 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 **Komendy komunikacyjne:**
 * podaj swoje koordynaty
 * prezentuj zgromadzone dane
+* opisz
