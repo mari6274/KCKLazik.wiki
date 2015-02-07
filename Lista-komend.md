@@ -27,3 +27,9 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * oraz
 * potem
 * następnie
+
+**Kierunki:**
+* lewy, zachód, zachodni
+* góra, północ, północny
+* prawy, wschód, wschodni
+* dół, południe, południowy
