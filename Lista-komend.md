@@ -5,7 +5,7 @@
 Można wydawać więcej niż jedną komendę służą do tago zdania złożone. Przykładowa formuła: _"komenda1 i komenda2"_.
 
 **Komendy służące do przemieszczania:**
-* znajdź trase do [podaj współrzędne x, y] - znajduje trase do podanych parametrów i się tam przemieszcza, jeśli parametry są poza obszarem ekploracji wypisuje "Podana pozycja jest poza obszarem ekploracji", jeśli znajduje się tam obiekt wypisze "Podana pozycja koliduje z obiektem: _nazwa obiektu_"
+* **znajdź trase do [podaj współrzędne x, y]** - znajduje trase do podanych parametrów i się tam przemieszcza, jeśli parametry są poza obszarem ekploracji wypisuje "Podana pozycja jest poza obszarem ekploracji", jeśli znajduje się tam obiekt wypisze "Podana pozycja koliduje z obiektem: _nazwa obiektu_"
 * idż po prostej do _"nazwa obiektu"_
 * obroc sie w _"podaj stronę"_
 * obróć się w _"podaj stronę"_
