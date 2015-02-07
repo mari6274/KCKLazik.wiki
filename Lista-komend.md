@@ -9,6 +9,9 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * **idź do [podaj współrzędne x, y]** - przemieszcza sie do wskazanego kierunku, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
 * **idź po prostej do [podaj współrzędne x, y]** - przemieszcza sie do wskazanego kierunku, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
 * **przesuń się o [ile ma sie przesunąć] w [podaj kierunek]** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
+* **przesuń się o [ile ma sie przesunąć] [podaj kierunek]** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
+* **przesuń się w [podaj kierunek] o [ile ma sie przesunąć]** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
+* **przesuń się [ile ma sie przesunąć] [podaj kierunek] //parametry można dowolnie zamieniać** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
 * obroc sie w _"podaj stronę"_
 * obróć się w _"podaj stronę"_
 * zbliż się do _"nazwa obiektu"_
