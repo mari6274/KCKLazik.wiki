@@ -8,6 +8,7 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * **znajdź trase do [podaj współrzędne x, y]** - znajduje trase do podanych parametrów i się tam przemieszcza, jeśli parametry są poza obszarem ekploracji wypisuje "Podana pozycja jest poza obszarem ekploracji", jeśli znajduje się tam obiekt wypisze "Podana pozycja koliduje z obiektem: _nazwa obiektu_"
 * **idź do [podaj współrzędne x, y]** - przemieszcza sie do wskazanego kierunku, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
 * **idź po prostej do [podaj współrzędne x, y]** - przemieszcza sie do wskazanego kierunku, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
+* **przesuń się o [ile ma sie przesunąć] w [podaj kierunek]** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
 * obroc sie w _"podaj stronę"_
 * obróć się w _"podaj stronę"_
 * zbliż się do _"nazwa obiektu"_
