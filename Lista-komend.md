@@ -20,7 +20,7 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * **opisz otoczenie** - wypisuje w info box'ie najbliższe obiekty
 * **opisz najbliższe otoczenie** - wypisuje w info box'ie najbliższe obiekty
 * **opisz [sąsiad, sąsiedni, sąsiadujący, sąsiedztwo, sąsiadować, obok, blisko]** - opisuje przyległe obiekty do łazika, rozkazy podobne: **_wymień_**
-* **podaj swoje koordynaty** - podaje swoją pozycję
+* **"podaj" [swoje, łazika, aktualny, własny] [koordynaty, pozycję, współrzędne]** - podaje swoją pozycję
 
 **Wyrazy służące do łączenia zdań:**
 * i
