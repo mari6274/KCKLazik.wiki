@@ -13,16 +13,8 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * **przesuń się w [podaj kierunek] o [ile ma sie przesunąć]** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
 * **przesuń się [ile ma sie przesunąć] [podaj kierunek] //parametry można dowolnie zamieniać** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
 * **obróć się w [podaj kierunek]** - obraca się we wskazany kierunek względem odniesienia pytającego
-* zbliż się do _"nazwa obiektu"_
-
-**Komendy operacyjne:**
-* sfotografuj
-* analizuj próbkę _"podaj dwa argumenty"_
-* analizuj probke _"podaj dwa argumenty"_
 
 **Komendy komunikacyjne:**
 * **opisz otoczenie** - wypisuje w info box'ie najbliższe obiekty
 * **opisz najbliższe otoczenie** - wypisuje w info box'ie najbliższe obiekty
 * **podaj swoje koordynaty** - podaje swoją pozycję
-* prezentuj zgromadzone dane
-* opisz
