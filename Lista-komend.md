@@ -23,6 +23,6 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 **Komendy komunikacyjne:**
 * **opisz otoczenie** - wypisuje w info box'ie najbliższe obiekty
 * **opisz najbliższe otoczenie** - wypisuje w info box'ie najbliższe obiekty
-* podaj swoje koordynaty
+* **podaj swoje koordynaty** - podaje swoją pozycję
 * prezentuj zgromadzone dane
 * opisz
