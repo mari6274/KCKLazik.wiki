@@ -5,7 +5,7 @@
 Można wydawać więcej niż jedną komendę służą do tago zdania złożone. Przykładowa formuła: _"komenda1 i komenda2"_.
 
 **Komendy służące do przemieszczania:**
-* **znajdź trase do [podaj współrzędne x, y]** - znajduje trase do podanych parametrów i się tam przemieszcza, jeśli parametry są poza obszarem ekploracji wypisuje "Podana pozycja jest poza obszarem ekploracji", jeśli znajduje się tam obiekt wypisze "Podana pozycja koliduje z obiektem: _nazwa obiektu_"
+* **znajdź trase do [podaj współrzędne x, y]** - znajduje trase do podanych parametrów i się tam przemieszcza, jeśli parametry są poza obszarem ekploracji wypisuje "Podana pozycja jest poza obszarem ekploracji", jeśli znajduje się tam obiekt wypisze "Podana pozycja koliduje z obiektem: _nazwa obiektu_", rozkazy podobne: _wyszukaj do, szukaj do, poszukaj do, automat do, auto do, automatycznie do, wyznacz do_
 * **idź do [podaj współrzędne x, y]** - przemieszcza sie do wskazanego kierunku, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
 * **idź po prostej do [podaj współrzędne x, y]** - przemieszcza sie do wskazanego kierunku, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
 * **przesuń się o [ile ma sie przesunąć] w [podaj kierunek]** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji"
