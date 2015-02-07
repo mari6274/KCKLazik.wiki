@@ -12,7 +12,7 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * **przesuń się o [ile ma sie przesunąć] [podaj kierunek]** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji", rozkazy podobne: _**cofać się, jechać, przesunąć się**_
 * **przesuń się w [podaj kierunek] o [ile ma sie przesunąć]** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji", rozkazy podobne: _**cofać się, jechać, przesunąć się**_
 * **przesuń się [ile ma sie przesunąć] [podaj kierunek] //parametry można dowolnie zamieniać** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji", rozkazy podobne: _**cofać się, jechać, przesunąć się**_
-* **obróć się w [podaj kierunek]** - obraca się we wskazany kierunek względem odniesienia pytającego
+* **obróć się w [podaj kierunek]** - obraca się we wskazany kierunek względem odniesienia pytającego, rozkazy podobne: _**odwróć się, zwróć się, skręć**_
 * **idź do [nazwa obiektu(parametr x, parametr y)]** - łazik idzie do podanego obiektu, chyba że napotka przeszkodę, rozkazy podobne: _**jedź do, przesuń do, przesuń się do**_
 
 
