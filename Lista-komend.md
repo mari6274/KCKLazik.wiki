@@ -15,12 +15,14 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * **obróć się w [podaj kierunek]** - obraca się we wskazany kierunek względem odniesienia pytającego, rozkazy podobne: _**odwróć się, zwróć się, skręć**_
 * **idź do [nazwa obiektu(parametr x, parametr y)]** - łazik idzie do podanego obiektu, chyba że napotka przeszkodę, rozkazy podobne: _**jedź do, przesuń do, przesuń się do**_
 
-
 **Komendy komunikacyjne:**
 * **opisz otoczenie** - wypisuje w info box'ie najbliższe obiekty
 * **opisz najbliższe otoczenie** - wypisuje w info box'ie najbliższe obiekty
 * **opisz [sąsiad, sąsiedni, sąsiadujący, sąsiedztwo, sąsiadować, obok, blisko]** - opisuje przyległe obiekty do łazika, rozkazy podobne: **_wymień_**
 * **"podaj" [swoje, łazika, aktualny, własny] [koordynaty, pozycję, współrzędne]** - podaje swoją pozycję
+
+**Komendy operacyjne:**
+* **rozłącz** - wychodzi z programu, analogiczne rozkazy: **_wyjdź, wyłącz, opóść_**
 
 **Wyrazy służące do łączenia zdań:**
 * i
