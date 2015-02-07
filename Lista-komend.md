@@ -16,10 +16,10 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * **jechać [ile ma sie przesunąć] [podaj kierunek] //parametry można dowolnie zamieniać** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji", inne rozkazy analogiczne do przesuń się
 * **przesunąć się [ile ma sie przesunąć] [podaj kierunek] //parametry można dowolnie zamieniać** - przemieszcza się we wskazany kierunek, jeśli napotka przeszkodę wypisze "Nie można przejść gdyż napotkano obiekt: _nazwa obiektu_", jeśli łazik napotka koniec obszaru eksploracji do wypisze "Podana pozycja jest poza obszarem ekploracji", inne rozkazy analogiczne do przesuń się
 * **obróć się w [podaj kierunek]** - obraca się we wskazany kierunek względem odniesienia pytającego
-* **iść do [nazwa obiektu(parametr x, parametr y)] - łazik idzie do podanego obiektu, chyba że napotka przeszkodę
-* **jedź do [nazwa obiektu(parametr x, parametr y)] - łazik idzie do podanego obiektu, chyba że napotka przeszkodę
-* **przesuń do [nazwa obiektu(parametr x, parametr y)] - łazik idzie do podanego obiektu, chyba że napotka przeszkodę
-* **przesuń się do [nazwa obiektu(parametr x, parametr y)] - łazik idzie do podanego obiektu, chyba że napotka przeszkodę
+* **iść do [nazwa obiektu(parametr x, parametr y)]** - łazik idzie do podanego obiektu, chyba że napotka przeszkodę
+* **jedź do [nazwa obiektu(parametr x, parametr y)]** - łazik idzie do podanego obiektu, chyba że napotka przeszkodę
+* **przesuń do [nazwa obiektu(parametr x, parametr y)]** - łazik idzie do podanego obiektu, chyba że napotka przeszkodę
+* **przesuń się do [nazwa obiektu(parametr x, parametr y)]** - łazik idzie do podanego obiektu, chyba że napotka przeszkodę
 
 **Komendy komunikacyjne:**
 * **opisz otoczenie** - wypisuje w info box'ie najbliższe obiekty
