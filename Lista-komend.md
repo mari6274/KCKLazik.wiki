@@ -22,7 +22,7 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * **"podaj" [swoje, łazika, aktualny, własny] [koordynaty, pozycję, współrzędne]** - podaje swoją pozycję
 
 **Komendy operacyjne:**
-* **rozłącz** - wychodzi z programu, analogiczne rozkazy: **_wyjdź, wyłącz, opóść_**
+* **rozłącz** - wychodzi z programu, analogiczne rozkazy: **_wyjdź, wyłącz, opuść_**
 
 **Wyrazy służące do łączenia zdań:**
 * i
