@@ -33,3 +33,5 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * góra, północ, północny
 * prawy, wschód, wschodni
 * dół, południe, południowy
+* przed, przód
+* tył, cofać
