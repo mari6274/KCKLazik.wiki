@@ -22,6 +22,8 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * analizuj probke _"podaj dwa argumenty"_
 
 **Komendy komunikacyjne:**
+* **opisz otoczenie** - wypisuje w info box'ie najbliższe obiekty
+* **opisz najbliższe otoczenie** - wypisuje w info box'ie najbliższe obiekty
 * podaj swoje koordynaty
 * prezentuj zgromadzone dane
 * opisz
