@@ -24,6 +24,7 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 
 **Komendy operacyjne:**
 * **rozłącz** - wychodzi z programu, analogiczne rozkazy: **_wyjdź, wyłącz, opuść_**
+* **kopać [kierunek + za, naprzeciw, - cofać]** - kopie dziure w podanym kierunku
 
 **Wyrazy służące do łączenia zdań:**
 * i
@@ -35,6 +36,6 @@ Można wydawać więcej niż jedną komendę służą do tago zdania złożone. 
 * lewy, zachód, zachodni
 * góra, północ, północny
 * prawy, wschód, wschodni
-* dół, południe, południowy
+* dół, dołu, południe, południowy
 * przed, przód
 * tył, cofać
