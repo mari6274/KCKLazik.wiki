@@ -16,6 +16,9 @@
 4. Morfeusz
 5. [ESpeak](https://github.com/mari6274/KCKLazik/wiki/Espeak#espeak)
 
+**Algorytmy:**
+* A* (AStar)
+
 **Przykład dialogu z agentem:**
 
     >>> Przesuń się o 100 w lewo
