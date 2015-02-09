@@ -5,7 +5,7 @@ Na początku nasza grupa chciała zrobić grę o poczukiwaczu przygód. Jednak 2
 
 **Interpreter**
 
-Przez parę tygodni po ustaleniu konceptu projektu przyszedł czas na interpreter poleceń. W naszych poszukiwaniach wybór padł na AIML i morfeusza. Nie wiedzieliśmy co wybrać, więc prace nad interpreterem poszły w dwóch kierunkach. Sławek zajął się Marfeuszem, a Paweł AIML'em. Mariusz tym czasem zajął się rozbudową programu o linie komend, infobox, grafiką, a w międzyczasie dopomagał w obu projektach interpretera. W wyścigu wygrał AIML.
+Przez parę tygodni po ustaleniu konceptu projektu przyszedł czas na interpreter poleceń. W naszych poszukiwaniach wybór padł na AIML i morfeusza. Nie wiedzieliśmy co wybrać, więc prace nad interpreterem poszły w dwóch kierunkach. Sławek zajął się Morfeuszem, a Paweł AIML'em. Mariusz tym czasem zajął się rozbudową programu o linie komend, infobox, grafiką, a w międzyczasie dopomagał w obu projektach interpretera. W wyścigu wygrał AIML.
 
 **Ostatnie tygodnie do oddania projektu**
 
