@@ -9,4 +9,4 @@ Przez parę tygodni po ustaleniu konceptu projektu przyszedł czas na interprete
 
 **Ostatnie tygodnie do oddania projektu**
 
-Po stworzeniu podstawy symulatora, przyszedł czas na stworzenie poleceń. Tym zadaniem zajeli się głównie Mariusz i Paweł. Międzyczasie Mariusz poprawiał działanie kodu programu. Tymczasem Sławek zajął się opuszczoną wiki. W czasie pisania i poprawiania komend Mariusz połączył eSpeak z naszym programem.
+Po stworzeniu podstawy symulatora, przyszedł czas na stworzenie poleceń. Tym zadaniem zajeli się głównie Mariusz i Paweł. Międzyczasie Mariusz poprawiał działanie kodu programu. Tymczasem Sławek zajął się opuszczoną wiki. W czasie pisania i poprawiania komend Mariusz połączył eSpeak z naszym programem.W ostatnim tygodniu przed oddaniem Mariusz napisał interpreter na bazie morfeusza.
