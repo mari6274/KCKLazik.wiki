@@ -20,7 +20,7 @@
 
     >>> Przesuń się o 100 w lewo
     Nie można przejść gdyż napotkano obiekt: dziura
-    >>> Gdzie jesteś ?
+    >>> Gdzie jesteś
     Aktualna pozycja to: 24 20
     >>> znajdź trasę do 200 120 i kop w lewo
     Podana pozycja jest poza obszarem eksploracji
