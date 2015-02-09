@@ -14,4 +14,3 @@
 
 **Narzędzia wykorzystane do jego stworzenia:** AIML i kod w C++
 
-
