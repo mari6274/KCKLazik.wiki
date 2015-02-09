@@ -4,4 +4,3 @@
 
 **Linki po więcej informacji:**
 * [http://pl.wikipedia.org/wiki/AIML](http://pl.wikipedia.org/wiki/AIML)
-* [http://www.alicebot.org/](http://www.alicebot.org/)
