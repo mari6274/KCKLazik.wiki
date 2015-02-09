@@ -26,4 +26,5 @@
     Podana pozycja jest poza obszarem eksploracji
     //kopie dziure po swojej lewej
     >>> rozłącz
-   //wyłancza program
+    //wyłancza program
+
